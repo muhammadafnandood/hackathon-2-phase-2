@@ -1,0 +1,24 @@
+{
+  "name": "task-app-backend",
+  "version": "1.0.0",
+  "description": "Backend for the task management application",
+  "main": "src/main.py",
+  "scripts": {
+    "start": "uvicorn src.main:app --reload",
+    "dev": "uvicorn src.main:app --reload --port 8000",
+    "test": "pytest"
+  },
+  "dependencies": {
+    "fastapi": "^0.104.1",
+    "uvicorn": "^0.24.0",
+    "python-jose": "^3.3.0",
+    "passlib": "^1.7.4",
+    "python-dotenv": "^1.0.0",
+    "sqlmodel": "^0.0.11",
+    "httpx": "^0.25.2"
+  },
+  "devDependencies": {
+    "pytest": "^7.4.3",
+    "pytest-asyncio": "^0.21.1"
+  }
+}

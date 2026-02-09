@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.next/
+
+# Env
+.env
+.env.local
+
+# AI / editor junk
+claude/
+.history/
+.qwen/
+QWEN.md
+
+# Git extra txt
+.git.txt
+.gitignored.txt
+
+# System
+*.lnk

@@ -1,0 +1,26 @@
+[project]
+name = "task-app-backend"
+version = "1.0.0"
+description = "Backend for the task management application"
+authors = ["Developer <developer@example.com>"]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi>=0.104.1",
+    "uvicorn>=0.24.0",
+    "python-jose>=3.3.0",
+    "passlib>=1.7.4",
+    "python-dotenv>=1.0.0",
+    "sqlmodel>=0.0.11",
+    "httpx>=0.25.2",
+    "better-exceptions>=0.3.3",
+    "pyjwt>=2.8.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.3",
+    "pytest-asyncio>=0.21.1",
+    "black>=23.9.1",
+    "flake8>=6.0.0"
+]
